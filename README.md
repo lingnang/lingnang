@@ -1,7 +1,9 @@
 <!-- LINGNANG / Profile README / Premium dark-gold edition -->
 
 <div align="center">
-  <img src="assets/banner.svg" width="100%" alt="LINGNANG — Digital Forge" />
+  <img src="assets/banner.svg" width="100%" alt="LINGNANG — Blacksite Digital Forge" />
+  <br/><br/>
+  <img src="assets/console.svg" width="100%" alt="Lingnang system console" />
   <br/><br/>
   <a href="https://github.com/lingnang"><img src="https://komarev.com/ghpvc/?username=lingnang&style=for-the-badge&color=D6AD55&label=VISITORS" alt="Profile visitors"/></a>
   <a href="https://github.com/lingnang?tab=followers"><img src="https://img.shields.io/github/followers/lingnang?style=for-the-badge&color=171717&labelColor=9B742F&logo=github&label=FOLLOWERS" alt="Followers"/></a>
