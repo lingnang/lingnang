@@ -7,7 +7,7 @@
   <a href="https://github.com/lingnang?tab=followers"><img src="https://img.shields.io/github/followers/lingnang?style=for-the-badge&color=171717&labelColor=9B742F&logo=github&label=FOLLOWERS" alt="Followers"/></a>
   <a href="https://github.com/lingnang?tab=repositories"><img src="https://img.shields.io/badge/OPEN%20SOURCE-EXPLORE-D6AD55?style=for-the-badge&labelColor=101114" alt="Open source"/></a>
   <br/><br/>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=D6AD55&center=true&vCenter=true&width=720&lines=Building+tools%2C+not+just+ ಕಲ;Security+%C2%B7+Kernel+%C2%B7+Automation+%C2%B7+AI;Explore+the+unknown.+Engineer+the+possible." alt="Typing introduction"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=D6AD55&center=true&vCenter=true&width=720&lines=Building+tools%2C+not+just+talking;Security+%C2%B7+Kernel+%C2%B7+Automation+%C2%B7+AI;Explore+the+unknown.+Engineer+the+possible." alt="Typing introduction"/>
 </div>
 
 <h2 align="center">你好，我是 Lingnang ｜ Hello, I'm Lingnang</h2>
