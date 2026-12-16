@@ -1,24 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-  <title id="title">LINGNANG — Independent Developer</title>
-  <desc id="desc">Black and gold cyberpunk inspired developer banner.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#08090d"/><stop offset=".55" stop-color="#15120c"/><stop offset="1" stop-color="#050608"/></linearGradient>
-    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b6824"/><stop offset=".5" stop-color="#ffe3a0"/><stop offset="1" stop-color="#b9872d"/></linearGradient>
-    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#d4a94d" stroke-opacity=".10" stroke-width="1"/></pattern>
-    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-  </defs>
-  <rect width="1200" height="360" rx="22" fill="url(#bg)"/>
-  <rect width="1200" height="360" rx="22" fill="url(#grid)"/>
-  <path d="M0 278H1200M0 286H1200" stroke="#d4a94d" stroke-opacity=".25"/>
-  <path d="M70 60H330L350 80H530M870 60H1125V115M70 300H250L280 270H410M900 300H1130V245" fill="none" stroke="url(#gold)" stroke-opacity=".55" stroke-width="2"/>
-  <circle cx="70" cy="60" r="4" fill="#ffe3a0" filter="url(#glow)"/><circle cx="1125" cy="115" r="4" fill="#ffe3a0" filter="url(#glow)"/>
-  <g fill="#f7e8c5" font-family="Segoe UI,Arial,sans-serif">
-    <text x="82" y="153" font-size="18" letter-spacing="8" fill="#d9b76d">INDEPENDENT DEVELOPER / OPEN SOURCE</text>
-    <text x="78" y="235" font-size="78" font-weight="700" letter-spacing="3">LINGNANG</text>
-    <text x="84" y="276" font-size="20" letter-spacing="4" fill="#c9a65a">BUILD · EXPLORE · AUTOMATE · SECURE</text>
-  </g>
-  <g transform="translate(1010 180)" fill="none" stroke="url(#gold)" stroke-width="2">
-    <path d="M0 -62L54 -31V31L0 62L-54 31V-31Z"/><path d="M0 -42L36 -21V21L0 42L-36 21V-21Z"/><path d="M0 -22V22M-19 0H19"/>
-  </g>
-  <text x="82" y="330" fill="#8e7b55" font-family="Consolas,monospace" font-size="12" letter-spacing="2">GITHUB.COM/LINGNANG</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="t d">
+<title id="t">LINGNANG // DIGITAL FORGE</title><desc id="d">Premium dark cyberpunk banner with gold neon circuitry, orbital geometry and terminal motifs.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#050608"/><stop offset=".48" stop-color="#11100d"/><stop offset="1" stop-color="#030405"/></linearGradient>
+ <linearGradient id="g" x1="0" x2="1"><stop stop-color="#75501b"/><stop offset=".28" stop-color="#d5a84c"/><stop offset=".53" stop-color="#fff0bf"/><stop offset=".78" stop-color="#c18b32"/><stop offset="1" stop-color="#664519"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#d8a844" stop-opacity=".2"/><stop offset="1" stop-color="#d8a844" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#c99a3d" stroke-opacity=".075"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1200" height="430" rx="24" fill="url(#bg)"/><rect width="1200" height="430" rx="24" fill="url(#grid)"/>
+<ellipse cx="850" cy="205" rx="300" ry="230" fill="url(#halo)"/>
+<g fill="none" stroke="url(#g)" stroke-opacity=".58" stroke-width="1.5">
+ <path d="M0 92H190L222 124H360M0 106H178L210 138H325M1200 78H1050L1018 110H940M1200 94H1066L1034 126H980"/>
+ <path d="M0 330H170L205 295H360M0 346H155L190 311H300M1200 320H1050L1018 286H930M1200 340H1070L1038 308H980"/>
+ <path d="M72 0V42L100 70H155M1120 0V40L1090 70H1030M80 430V390L112 358H180M1110 430V390L1078 358H1020"/>
+</g>
+<g fill="#eac879" filter="url(#glow)"><circle cx="190" cy="92" r="3"/><circle cx="1050" cy="78" r="3"/><circle cx="170" cy="330" r="3"/><circle cx="1050" cy="320" r="3"/></g>
+<g transform="translate(875 205)" fill="none" stroke="url(#g)" filter="url(#glow)">
+ <circle r="142" stroke-width="1.2" stroke-opacity=".6"/><circle r="122" stroke-width="1" stroke-dasharray="3 9" opacity=".8"/><circle r="96" stroke-width="2" stroke-opacity=".85"/>
+ <path d="M0 -174V-126M0 126V174M-174 0H-126M126 0H174M-123 -123L-89 -89M123 -123L89 -89M-123 123L-89 89M123 123L89 89" stroke-width="2"/>
+ <path d="M0 -76L66 -38V38L0 76L-66 38V-38Z" stroke-width="2.4"/><path d="M0 -48L42 -24V24L0 48L-42 24V-24Z" stroke-width="1.4"/>
+ <path d="M0 -22V22M-19 0H19M-15 -15L15 15M15 -15L-15 15" stroke-width="2"/>
+</g>
+<g font-family="Consolas,monospace" fill="#b89a60" font-size="11" letter-spacing="2" opacity=".8">
+ <text x="74" y="54">SYS // PROFILE_NODE_01</text><text x="930" y="54">SECURE BUILD ENVIRONMENT</text>
+ <text x="74" y="385">LATENCY: LOW  /  MODE: CREATE</text><text x="930" y="385">OPEN SOURCE // EST. 2026</text>
+</g>
+<g font-family="Segoe UI,Arial,sans-serif">
+ <text x="86" y="145" fill="#d7b56c" font-size="16" letter-spacing="7">INDEPENDENT DEVELOPER</text>
+ <text x="78" y="232" fill="#fff0c8" font-size="86" font-weight="800" letter-spacing="2">LINGNANG</text>
+ <path d="M86 258H610" stroke="url(#g)" stroke-width="2"/>
+ <text x="88" y="297" fill="#e1c27b" font-size="21" letter-spacing="4">DIGITAL FORGE  /  ENGINEERING LAB</text>
+ <text x="88" y="335" fill="#9c8b67" font-size="14" letter-spacing="2">AI  ·  SECURITY  ·  KERNEL  ·  AUTOMATION</text>
+</g>
+<g transform="translate(86 360)" fill="#c9a14e"><rect width="7" height="7" rx="1"/><rect x="13" width="7" height="7" rx="1" opacity=".65"/><rect x="26" width="7" height="7" rx="1" opacity=".35"/></g>
 </svg>
