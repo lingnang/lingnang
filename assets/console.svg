@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-labelledby="t d">
+<title id="t">Lingnang system console</title><desc id="d">A compact black and gold console showing engineering domains and operating principles.</desc>
+<defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#090a0c"/><stop offset="1" stop-color="#17130d"/></linearGradient><linearGradient id="g"><stop stop-color="#8b6227"/><stop offset=".5" stop-color="#f0d18a"/><stop offset="1" stop-color="#9c6c29"/></linearGradient></defs>
+<rect x="1" y="1" width="1198" height="188" rx="12" fill="url(#b)" stroke="#a77c37" stroke-opacity=".65"/>
+<path d="M1 42H1199" stroke="#a77c37" stroke-opacity=".45"/><circle cx="22" cy="22" r="5" fill="#e0b75d"/><circle cx="42" cy="22" r="5" fill="#9c3029"/><circle cx="62" cy="22" r="5" fill="#75613d"/>
+<text x="88" y="27" fill="#d9bd7c" font-family="Consolas,monospace" font-size="13" letter-spacing="2">LINGNANG / SYSTEM CONSOLE</text>
+<text x="1110" y="27" fill="#8e805e" font-family="Consolas,monospace" font-size="11" text-anchor="end">STATUS: BUILDING</text>
+<g font-family="Consolas,monospace">
+ <g transform="translate(34 76)"><text fill="#e5c77e" font-size="12">01 / INTELLIGENCE</text><text y="30" fill="#a9a08c" font-size="13">AI · AGENT SYSTEMS</text><path d="M0 47H240" stroke="url(#g)" stroke-width="2"/></g>
+ <g transform="translate(330 76)"><text fill="#e5c77e" font-size="12">02 / SECURITY</text><text y="30" fill="#a9a08c" font-size="13">RESEARCH · VALIDATION</text><path d="M0 47H240" stroke="url(#g)" stroke-width="2"/></g>
+ <g transform="translate(626 76)"><text fill="#e5c77e" font-size="12">03 / LOW LEVEL</text><text y="30" fill="#a9a08c" font-size="13">ANDROID · LINUX KERNEL</text><path d="M0 47H240" stroke="url(#g)" stroke-width="2"/></g>
+ <g transform="translate(922 76)"><text fill="#e5c77e" font-size="12">04 / AUTOMATION</text><text y="30" fill="#a9a08c" font-size="13">TOOLS · INFRASTRUCTURE</text><path d="M0 47H240" stroke="url(#g)" stroke-width="2"/></g>
+</g>
+<text x="34" y="165" fill="#8f805d" font-family="Consolas,monospace" font-size="11" letter-spacing="1.5">CURIOSITY → RESEARCH → ENGINEERING → SHIP</text>
+<text x="1165" y="165" fill="#d7b56b" font-family="Consolas,monospace" font-size="11" text-anchor="end">[ ALL SYSTEMS NOMINAL ]</text>
+</svg>
